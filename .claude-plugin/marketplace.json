@@ -1,0 +1,7 @@
+{
+  "name": "vexelele",
+  "owner": { "name": "vexelele" },
+  "plugins": [
+    { "name": "vexelele", "source": "./plugins/vexelele", "description": "Экономия лимита, заметки по проекту и команда /reed: Claude помнит, на чём остановился." }
+  ]
+}
