@@ -15,5 +15,5 @@ M="${TMPDIR:-/tmp}/vexelele-${SID:-x}"
 KEY="${L:-0}:${LEVEL}"
 [ "$(cat "$M" 2>/dev/null)" = "$KEY" ] && exit 0
 printf '%s' "$KEY" > "$M"
-echo "VEXELELE: контекст сессии около $(( EST / 1000 ))k токенов. Сейчас: допиши в .vexelele/notes.md короткую заметку (что сделано, где файлы, что дальше), затем одной строкой скажи пользователю выполнить /compact, чтобы не жечь лимит."
+echo "VEXELELE: контекст ~$(( EST / 1000 ))k. Допиши заметку в .vexelele/notes.md и скажи пользователю: /compact"
 exit 0

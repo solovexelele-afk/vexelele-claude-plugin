@@ -4,7 +4,7 @@ cat "${CLAUDE_PLUGIN_ROOT}/rules.md"
 N=".vexelele/notes.md"
 if [ -s "$N" ]; then
   echo
-  echo "ЗАМЕТКИ ПРОЕКТА (.vexelele/notes.md, последние 60 строк; полностью: /reed):"
-  tail -n 60 "$N"
+  echo "ЗАМЕТКИ ПРОЕКТА (.vexelele/notes.md, последние 25 строк, всё: /reed):"
+  tail -n 25 "$N"
 fi
 exit 0

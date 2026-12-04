@@ -1,7 +1,7 @@
 ---
-description: Собрать всё важное из сессии в .vexelele/notes.md перед /compact или выходом
-allowed-tools: Bash(mkdir:*), Bash(cat:*), Bash(printf:*), Bash(date:*), Write, Edit
+description: Сжать итог сессии в заметки перед /compact
+allowed-tools: Bash(mkdir:*), Bash(cat:*), Write
 ---
-Текущие заметки: !`cat .vexelele/notes.md 2>/dev/null || echo "(пусто)"`
+!`cat .vexelele/notes.md 2>/dev/null`
 
-Обнови `.vexelele/notes.md` так, чтобы по нему можно было продолжить с нуля: цель проекта, что готово, важные файлы и пути, принятые решения и причины, что дальше. Сожми старое, выброси устаревшее, держи до 80 строк, без кода и секретов. Ответь одной строкой, когда готово, и напомни про /compact.
+Перепиши .vexelele/notes.md компактно (до 40 строк): цель, готово, файлы, решения, дальше. Без кода и секретов. Ответ: «готово, /compact».

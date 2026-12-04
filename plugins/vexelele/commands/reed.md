@@ -1,11 +1,8 @@
 ---
-description: Вспомнить проект по заметкам (.vexelele/notes.md) и продолжить с места остановки
-allowed-tools: Bash(cat:*), Bash(ls:*), Bash(git status:*), Bash(git log:*)
+description: Вспомнить проект по заметкам и продолжить
+allowed-tools: Bash(cat:*), Bash(git log:*)
 ---
-Заметки проекта:
+!`cat .vexelele/notes.md 2>/dev/null || echo "(заметок нет)"`
+!`git log --oneline -3 2>/dev/null`
 
-!`cat .vexelele/notes.md 2>/dev/null || echo "(заметок пока нет)"`
-
-Последние коммиты: !`git log --oneline -5 2>/dev/null || echo "(не git-репозиторий)"`
-
-Вспомни по этим заметкам: что делали, на чём остановились, какие решения приняты. Ответь 3–6 короткими строками и предложи следующий шаг. Файлы не перечитывай без нужды.
+Вспомни: что делали, на чём стоп, решения. 3–5 строк и следующий шаг.

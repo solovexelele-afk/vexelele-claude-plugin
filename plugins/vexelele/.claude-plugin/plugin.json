@@ -1,6 +1,6 @@
 {
   "name": "vexelele",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Экономит лимит, ведёт заметки по проекту в .vexelele/notes.md, напоминает сжать сессию на ~200k контекста, команда /reed всё вспоминает.",
   "license": "MIT"
 }
